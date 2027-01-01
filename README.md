@@ -147,4 +147,4 @@ Les issues sont suivies dans [GitHub Issues](https://github.com/aphp/ig-template
 
 ## Licence
 
-CC0-1.0
+CC0-1.0 — voir [LICENSE](LICENSE). Développé par David Ouagne.
