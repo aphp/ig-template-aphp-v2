@@ -4,3 +4,6 @@
 *.db
 *.index.json
 .index.json
+
+# Python bytecode
+__pycache__/
